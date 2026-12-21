@@ -1,0 +1,23 @@
+@media (min-width: 761px) and (max-width: 1100px) {
+  .hero-grid { grid-template-columns: minmax(0, 1.22fr) minmax(0, 1fr); gap: 2rem; }
+  .contact-layout { grid-template-columns: 1fr; max-width: 760px; }
+  .contact-copy { max-width: 620px; }
+  .site-footer.premium-footer { min-height: 400px; }
+  .premium-footer-shell { width: calc(100% - 80px); min-height: 400px; padding-block: 1.75rem .9rem; }
+  .premium-footer-main { grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); gap: 1.35rem; padding-block: 1.65rem; }
+  .premium-footer-title { font-size: clamp(2rem, 3.2vw, 2.45rem); letter-spacing: .055em; }
+  .premium-footer-nav-column { gap: .95rem; }
+  .premium-footer-nav-column--studio { padding-left: .85rem; }
+  .premium-footer-nav a { font-size: .9rem; }
+  .premium-footer-arrow { width: 42px; height: 42px; }
+  .hero-visual { min-height: clamp(320px, 42vw, 430px); }
+  .service-grid, .tools-grid, .project-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .process-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .process-heading { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (orientation: landscape) and (max-height: 500px) and (min-width: 761px) and (max-width: 1100px) {
+  .hero { padding-top: 2.5rem; }
+  .hero-grid { grid-template-columns: 1.1fr .9fr; gap: 2rem; }
+  .hero-visual { max-width: 330px; }
+}

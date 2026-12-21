@@ -1,0 +1,13 @@
+@media (min-width: 1101px) {
+  .hero-grid { grid-template-columns: minmax(0, 1.22fr) minmax(0, 1fr); }
+  .contact-layout { grid-template-columns: minmax(0, .86fr) minmax(0, 1.14fr); }
+  .service-grid, .tools-grid, .project-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .process-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .process-heading { grid-template-columns: minmax(0, .95fr) minmax(0, 1.05fr); }
+}
+
+@media (orientation: landscape) and (max-height: 500px) and (min-width: 1101px) {
+  .hero { padding-top: 2.5rem; }
+  .hero-grid { grid-template-columns: 1.1fr .9fr; gap: 2rem; }
+  .hero-visual { max-width: 330px; }
+}
